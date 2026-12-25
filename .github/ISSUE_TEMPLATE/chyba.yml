@@ -1,0 +1,44 @@
+name: Nahlásiť chybu
+description: Našli ste chybu na stránke Byty a obyvatelia Bratislavy? Napíšte nám o nej.
+title: "Chyba: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ďakujeme, že nám pomáhate. **Hlásenie je verejné**, preto v ňom neuvádzajte osobné údaje.
+        Ak nechcete písať verejne alebo nemáte účet na GitHube, napíšte na [samosprava.data.opravy@gmail.com](mailto:samosprava.data.opravy@gmail.com).
+  # The site fills this field in through its id (report.js).
+  - type: input
+    id: stranka
+    attributes:
+      label: Stránka s chybou
+      description: Adresa stránky, na ktorej ste chybu našli.
+      placeholder: https://samosprava-v-datach.github.io/bratislava-byvanie/
+    validations:
+      required: true
+  - type: dropdown
+    id: druh
+    attributes:
+      label: Čoho sa chyba týka?
+      options:
+        - Nesprávne číslo alebo graf
+        - Chýbajúci alebo zastaraný údaj
+        - Chyba na mape
+        - Stránka nefunguje alebo sa zle zobrazuje
+        - Nezrozumiteľný text alebo preklep
+        - Iné
+    validations:
+      required: true
+  - type: textarea
+    id: popis
+    attributes:
+      label: Čo je nesprávne?
+      description: "Uveďte mestskú časť, rok a číslo, ktoré je nesprávne."
+    validations:
+      required: true
+  - type: textarea
+    id: spravne
+    attributes:
+      label: Ako to má byť správne?
+      description: Ak viete, pridajte odkaz na zdroj. Pomôže nám údaj overiť.

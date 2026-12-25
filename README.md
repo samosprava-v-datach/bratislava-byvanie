@@ -35,6 +35,6 @@ Use `--stored` to recompute from `data/raw/` without downloading.
 
 ## Design
 
-`site/samosprava.css`, `site/theme.js`, `site/logo/` and the fonts are shared
+`site/samosprava.css`, `site/theme.js`, `site/report.js`, `site/logo/` and the fonts are shared
 from the [design repository](https://github.com/samosprava-v-datach/design).
 `site/style.css` holds only what this page adds.
