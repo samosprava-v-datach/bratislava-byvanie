@@ -148,10 +148,11 @@ def page_shell(title: str, description: str, body: str, updated: date, prefix: s
 <link rel="stylesheet" href="{prefix}samosprava.css">
 <link rel="stylesheet" href="{prefix}style.css">
 <script src="{prefix}theme.js"></script>
+<script src="{prefix}report.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#obsah">Preskočiť na obsah</a>
-<header class="site-head"><div class="wrap"><img src="{prefix}logo/logo.svg" alt=""><b><a href="https://samosprava-v-datach.github.io/">Samospráva v dátach</a></b><span class="name"><a href="{home}">Byty a obyvatelia Bratislavy</a></span><small>neoficiálny projekt</small><a class="src" href="#zdroje">Odkiaľ sú údaje</a></div></header>
+<header class="site-head"><div class="wrap"><img src="{prefix}logo/logo.svg" alt=""><b><a href="https://samosprava-v-datach.github.io/">Samospráva v dátach</a></b><span class="name"><a href="{home}">Byty a obyvatelia Bratislavy</a></span><small>neoficiálny projekt</small><a class="src" href="#zdroje">Odkiaľ sú údaje</a><a class="report" href="https://github.com/samosprava-v-datach/bratislava-byvanie/issues/new?template=chyba.yml" target="_blank" rel="noopener">Nahlásiť chybu</a></div></header>
 <main id="obsah">
 {body}
 </main>
