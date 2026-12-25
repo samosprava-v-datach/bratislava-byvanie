@@ -158,7 +158,7 @@ def page_shell(title: str, description: str, body: str, updated: date, prefix: s
 <footer class="site-foot" id="zdroje"><div class="wrap">
 <b>Samospráva v dátach</b>
 <p class="note">Toto nie je oficiálna stránka mesta. Zdroj: <a href="{CATALOGUE}">Open Data Bratislava</a> (CC BY 4.0), <a href="https://skoly-obce.cvtisr.sk/">CVTI SR</a> a <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL). Údaje sme spočítali a upravili. Aktualizované {day(updated)}.</p>
-<ul><li><a href="https://samosprava-v-datach.github.io/municipal-tracker/">Hlasovania v mestách a krajoch</a></li><li><a href="https://samosprava-v-datach.github.io/trnava-crzp/">Výdavky mesta Trnava</a></li><li><a href="https://samosprava-v-datach.github.io/trnava-byvanie/">Byty a obyvatelia Trnavy</a></li></ul>
+<ul><li><a href="https://samosprava-v-datach.github.io/municipal-tracker/">Hlasovania v mestách a krajoch</a></li><li><a href="https://samosprava-v-datach.github.io/trnava-crzp/">Výdavky mesta Trnava</a></li><li><a href="https://samosprava-v-datach.github.io/bratislava-crzp/">Výdavky mesta Bratislava</a></li><li><a href="https://samosprava-v-datach.github.io/trnava-byvanie/">Byty a obyvatelia Trnavy</a></li></ul>
 <p>Našli ste chybu? Napíšte na <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>
 </div></footer>
 {script_tags}</body>
