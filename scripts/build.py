@@ -151,7 +151,7 @@ def page_shell(title: str, description: str, body: str, updated: date, prefix: s
 </head>
 <body>
 <a class="skip" href="#obsah">Preskočiť na obsah</a>
-<header class="site-head"><div class="wrap"><img src="{prefix}logo/logo.svg" alt=""><b><a href="{home}">Samospráva v dátach</a></b><span class="name"><a href="{home}">Byty a obyvatelia Bratislavy</a></span><small>neoficiálny projekt</small><a class="src" href="#zdroje">Odkiaľ sú údaje</a></div></header>
+<header class="site-head"><div class="wrap"><img src="{prefix}logo/logo.svg" alt=""><b><a href="https://samosprava-v-datach.github.io/">Samospráva v dátach</a></b><span class="name"><a href="{home}">Byty a obyvatelia Bratislavy</a></span><small>neoficiálny projekt</small><a class="src" href="#zdroje">Odkiaľ sú údaje</a></div></header>
 <main id="obsah">
 {body}
 </main>
