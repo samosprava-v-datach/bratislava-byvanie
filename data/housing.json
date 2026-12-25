@@ -1,0 +1,1552 @@
+{
+ "updated": "2026-12-25",
+ "population": [
+  {
+   "year": 2000,
+   "residents": 447345,
+   "arrived": 3657,
+   "left": 3915,
+   "moved": -258,
+   "change": null
+  },
+  {
+   "year": 2001,
+   "residents": 446543,
+   "arrived": 3950,
+   "left": 4028,
+   "moved": -78,
+   "change": -802
+  },
+  {
+   "year": 2002,
+   "residents": 427049,
+   "arrived": 4698,
+   "left": 5088,
+   "moved": -390,
+   "change": -19494
+  },
+  {
+   "year": 2003,
+   "residents": 425533,
+   "arrived": 4035,
+   "left": 5041,
+   "moved": -1006,
+   "change": -1516
+  },
+  {
+   "year": 2004,
+   "residents": 425155,
+   "arrived": 4708,
+   "left": 4784,
+   "moved": -76,
+   "change": -378
+  },
+  {
+   "year": 2005,
+   "residents": 425459,
+   "arrived": 5350,
+   "left": 4942,
+   "moved": 408,
+   "change": 304
+  },
+  {
+   "year": 2006,
+   "residents": 426091,
+   "arrived": 5825,
+   "left": 5175,
+   "moved": 650,
+   "change": 632
+  },
+  {
+   "year": 2007,
+   "residents": 426927,
+   "arrived": 6248,
+   "left": 5667,
+   "moved": 581,
+   "change": 836
+  },
+  {
+   "year": 2008,
+   "residents": 428791,
+   "arrived": 6823,
+   "left": 5537,
+   "moved": 1286,
+   "change": 1864
+  },
+  {
+   "year": 2009,
+   "residents": 431061,
+   "arrived": 6100,
+   "left": 4887,
+   "moved": 1213,
+   "change": 2270
+  },
+  {
+   "year": 2010,
+   "residents": 432801,
+   "arrived": 6297,
+   "left": 5542,
+   "moved": 755,
+   "change": 1740
+  },
+  {
+   "year": 2011,
+   "residents": 413192,
+   "arrived": 6356,
+   "left": 5002,
+   "moved": 1354,
+   "change": -19609
+  },
+  {
+   "year": 2012,
+   "residents": 415589,
+   "arrived": 6116,
+   "left": 4757,
+   "moved": 1359,
+   "change": 2397
+  },
+  {
+   "year": 2013,
+   "residents": 417389,
+   "arrived": 6045,
+   "left": 5090,
+   "moved": 955,
+   "change": 1800
+  },
+  {
+   "year": 2014,
+   "residents": 419678,
+   "arrived": 6776,
+   "left": 5755,
+   "moved": 1021,
+   "change": 2289
+  },
+  {
+   "year": 2015,
+   "residents": 422932,
+   "arrived": 8219,
+   "left": 6108,
+   "moved": 2111,
+   "change": 3254
+  },
+  {
+   "year": 2016,
+   "residents": 425923,
+   "arrived": 8090,
+   "left": 6399,
+   "moved": 1691,
+   "change": 2991
+  },
+  {
+   "year": 2017,
+   "residents": 429564,
+   "arrived": 8460,
+   "left": 6068,
+   "moved": 2392,
+   "change": 3641
+  },
+  {
+   "year": 2018,
+   "residents": 432864,
+   "arrived": 8086,
+   "left": 6069,
+   "moved": 2017,
+   "change": 3300
+  },
+  {
+   "year": 2019,
+   "residents": 437726,
+   "arrived": 10077,
+   "left": 6398,
+   "moved": 3679,
+   "change": 4862
+  },
+  {
+   "year": 2020,
+   "residents": 440948,
+   "arrived": 7784,
+   "left": 5508,
+   "moved": 2276,
+   "change": 3222
+  },
+  {
+   "year": 2021,
+   "residents": 475577,
+   "arrived": 7087,
+   "left": 6636,
+   "moved": 451,
+   "change": 34629
+  }
+ ],
+ "housing_stock": [
+  {
+   "year": 1980,
+   "flats": 127291
+  },
+  {
+   "year": 1991,
+   "flats": 161494
+  },
+  {
+   "year": 2001,
+   "flats": 165587
+  },
+  {
+   "year": 2011,
+   "flats": 196910
+  },
+  {
+   "year": 2021,
+   "flats": 248199
+  }
+ ],
+ "ages": [
+  5370,
+  5468,
+  5636,
+  5679,
+  5538,
+  5404,
+  5262,
+  5046,
+  4938,
+  4816,
+  4586,
+  4473,
+  4284,
+  3994,
+  3746,
+  3594,
+  3408,
+  3192,
+  3009,
+  2928,
+  3044,
+  3070,
+  3017,
+  3136,
+  3290,
+  3695,
+  4160,
+  4834,
+  5584,
+  6194,
+  6920,
+  7547,
+  8015,
+  8408,
+  8691,
+  9112,
+  9334,
+  9247,
+  9238,
+  9238,
+  9103,
+  9306,
+  9492,
+  9260,
+  8871,
+  8423,
+  8020,
+  7557,
+  6912,
+  6370,
+  5978,
+  5656,
+  5366,
+  5112,
+  5130,
+  5384,
+  5660,
+  5778,
+  5634,
+  5554,
+  5672,
+  5646,
+  5802,
+  6122,
+  6407,
+  6565,
+  6592,
+  6516,
+  6356,
+  6225,
+  5855,
+  5240,
+  4897,
+  4618,
+  4194,
+  3628,
+  3276,
+  3156,
+  2898,
+  2674,
+  2482,
+  2195,
+  1884,
+  1675,
+  1474,
+  1296,
+  1188,
+  1049,
+  1017,
+  926,
+  732,
+  586,
+  482,
+  382,
+  287,
+  219,
+  172,
+  128,
+  100,
+  88,
+  130
+ ],
+ "districts": [
+  {
+   "code": "529460",
+   "slug": "petrzalka",
+   "name": "Petržalka",
+   "okres": "Bratislava V",
+   "residents_2011": 105842,
+   "residents_2021": 114000,
+   "residents_growth": 8158,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 48755
+    },
+    {
+     "year": 1991,
+     "residents": 128251
+    },
+    {
+     "year": 2001,
+     "residents": 117227
+    },
+    {
+     "year": 2011,
+     "residents": 105842
+    },
+    {
+     "year": 2021,
+     "residents": 114000
+    }
+   ],
+   "flats_2011": 45271,
+   "flats_2021": 52379,
+   "flats_growth": 7108,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 15528
+    },
+    {
+     "year": 1991,
+     "flats": 41384
+    },
+    {
+     "year": 2001,
+     "flats": 39647
+    },
+    {
+     "year": 2011,
+     "flats": 45271
+    },
+    {
+     "year": 2021,
+     "flats": 52379
+    }
+   ],
+   "mean_age_2000": 34.48,
+   "mean_age_2021": 43.08
+  },
+  {
+   "code": "529320",
+   "slug": "ruzinov",
+   "name": "Ružinov",
+   "okres": "Bratislava II",
+   "residents_2011": 68574,
+   "residents_2021": 81004,
+   "residents_growth": 12430,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 84486
+    },
+    {
+     "year": 1991,
+     "residents": 73131
+    },
+    {
+     "year": 2001,
+     "residents": 70004
+    },
+    {
+     "year": 2011,
+     "residents": 68574
+    },
+    {
+     "year": 2021,
+     "residents": 81004
+    }
+   ],
+   "flats_2011": 39647,
+   "flats_2021": 49881,
+   "flats_growth": 10234,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 29599
+    },
+    {
+     "year": 1991,
+     "flats": 30441
+    },
+    {
+     "year": 2001,
+     "flats": 31224
+    },
+    {
+     "year": 2011,
+     "flats": 39647
+    },
+    {
+     "year": 2021,
+     "flats": 49881
+    }
+   ],
+   "mean_age_2000": 42.32,
+   "mean_age_2021": 43.09
+  },
+  {
+   "code": "528595",
+   "slug": "stare-mesto",
+   "name": "Staré Mesto",
+   "okres": "Bratislava I",
+   "residents_2011": 38655,
+   "residents_2021": 46080,
+   "residents_growth": 7425,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 59547
+    },
+    {
+     "year": 1991,
+     "residents": 49018
+    },
+    {
+     "year": 2001,
+     "residents": 44798
+    },
+    {
+     "year": 2011,
+     "residents": 38655
+    },
+    {
+     "year": 2021,
+     "residents": 46080
+    }
+   ],
+   "flats_2011": 22287,
+   "flats_2021": 28248,
+   "flats_growth": 5961,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 21614
+    },
+    {
+     "year": 1991,
+     "flats": 20012
+    },
+    {
+     "year": 2001,
+     "flats": 19074
+    },
+    {
+     "year": 2011,
+     "flats": 22287
+    },
+    {
+     "year": 2021,
+     "flats": 28248
+    }
+   ],
+   "mean_age_2000": 43.26,
+   "mean_age_2021": 43.66
+  },
+  {
+   "code": "529346",
+   "slug": "nove-mesto",
+   "name": "Nové Mesto",
+   "okres": "Bratislava III",
+   "residents_2011": 36314,
+   "residents_2021": 44458,
+   "residents_growth": 8144,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 47107
+    },
+    {
+     "year": 1991,
+     "residents": 40317
+    },
+    {
+     "year": 2001,
+     "residents": 37418
+    },
+    {
+     "year": 2011,
+     "residents": 36314
+    },
+    {
+     "year": 2021,
+     "residents": 44458
+    }
+   ],
+   "flats_2011": 18576,
+   "flats_2021": 27325,
+   "flats_growth": 8749,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 16939
+    },
+    {
+     "year": 1991,
+     "flats": 16974
+    },
+    {
+     "year": 2001,
+     "flats": 16675
+    },
+    {
+     "year": 2011,
+     "flats": 18576
+    },
+    {
+     "year": 2021,
+     "flats": 27325
+    }
+   ],
+   "mean_age_2000": 42.67,
+   "mean_age_2021": 41.93
+  },
+  {
+   "code": "529389",
+   "slug": "dubravka",
+   "name": "Dúbravka",
+   "okres": "Bratislava IV",
+   "residents_2011": 32607,
+   "residents_2021": 36206,
+   "residents_growth": 3599,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 40213
+    },
+    {
+     "year": 1991,
+     "residents": 37442
+    },
+    {
+     "year": 2001,
+     "residents": 35199
+    },
+    {
+     "year": 2011,
+     "residents": 32607
+    },
+    {
+     "year": 2021,
+     "residents": 36206
+    }
+   ],
+   "flats_2011": 15568,
+   "flats_2021": 18326,
+   "flats_growth": 2758,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 12832
+    },
+    {
+     "year": 1991,
+     "flats": 13487
+    },
+    {
+     "year": 2001,
+     "flats": 13971
+    },
+    {
+     "year": 2011,
+     "flats": 15568
+    },
+    {
+     "year": 2021,
+     "flats": 18326
+    }
+   ],
+   "mean_age_2000": 39.1,
+   "mean_age_2021": 43.49
+  },
+  {
+   "code": "529397",
+   "slug": "karlova-ves",
+   "name": "Karlova Ves",
+   "okres": "Bratislava IV",
+   "residents_2011": 32650,
+   "residents_2021": 35644,
+   "residents_growth": 2994,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 20856
+    },
+    {
+     "year": 1991,
+     "residents": 22154
+    },
+    {
+     "year": 2001,
+     "residents": 32843
+    },
+    {
+     "year": 2011,
+     "residents": 32650
+    },
+    {
+     "year": 2021,
+     "residents": 35644
+    }
+   ],
+   "flats_2011": 14389,
+   "flats_2021": 17565,
+   "flats_growth": 3176,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 6608
+    },
+    {
+     "year": 1991,
+     "flats": 7919
+    },
+    {
+     "year": 2001,
+     "flats": 12342
+    },
+    {
+     "year": 2011,
+     "flats": 14389
+    },
+    {
+     "year": 2021,
+     "flats": 17565
+    }
+   ],
+   "mean_age_2000": 35.54,
+   "mean_age_2021": 42.33
+  },
+  {
+   "code": "529354",
+   "slug": "raca",
+   "name": "Rača",
+   "okres": "Bratislava III",
+   "residents_2011": 19679,
+   "residents_2021": 25733,
+   "residents_growth": 6054,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 21913
+    },
+    {
+     "year": 1991,
+     "residents": 20784
+    },
+    {
+     "year": 2001,
+     "residents": 20172
+    },
+    {
+     "year": 2011,
+     "residents": 19679
+    },
+    {
+     "year": 2021,
+     "residents": 25733
+    }
+   ],
+   "flats_2011": 9177,
+   "flats_2021": 11543,
+   "flats_growth": 2366,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 7011
+    },
+    {
+     "year": 1991,
+     "flats": 7543
+    },
+    {
+     "year": 2001,
+     "flats": 7664
+    },
+    {
+     "year": 2011,
+     "flats": 9177
+    },
+    {
+     "year": 2021,
+     "flats": 11543
+    }
+   ],
+   "mean_age_2000": 40.6,
+   "mean_age_2021": 41.74
+  },
+  {
+   "code": "529311",
+   "slug": "podunajske-biskupice",
+   "name": "Podunajské Biskupice",
+   "okres": "Bratislava II",
+   "residents_2011": 20611,
+   "residents_2021": 23464,
+   "residents_growth": 2853,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 22937
+    },
+    {
+     "year": 1991,
+     "residents": 21087
+    },
+    {
+     "year": 2001,
+     "residents": 19749
+    },
+    {
+     "year": 2011,
+     "residents": 20611
+    },
+    {
+     "year": 2021,
+     "residents": 23464
+    }
+   ],
+   "flats_2011": 8946,
+   "flats_2021": 11459,
+   "flats_growth": 2513,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 6485
+    },
+    {
+     "year": 1991,
+     "flats": 6836
+    },
+    {
+     "year": 2001,
+     "flats": 6805
+    },
+    {
+     "year": 2011,
+     "flats": 8946
+    },
+    {
+     "year": 2021,
+     "flats": 11459
+    }
+   ],
+   "mean_age_2000": 37.73,
+   "mean_age_2021": 42.8
+  },
+  {
+   "code": "529338",
+   "slug": "vrakuna",
+   "name": "Vrakuňa",
+   "okres": "Bratislava II",
+   "residents_2011": 19177,
+   "residents_2021": 20711,
+   "residents_growth": 1534,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 12422
+    },
+    {
+     "year": 1991,
+     "residents": 18201
+    },
+    {
+     "year": 2001,
+     "residents": 18386
+    },
+    {
+     "year": 2011,
+     "residents": 19177
+    },
+    {
+     "year": 2021,
+     "residents": 20711
+    }
+   ],
+   "flats_2011": 7827,
+   "flats_2021": 9427,
+   "flats_growth": 1600,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 3758
+    },
+    {
+     "year": 1991,
+     "flats": 6065
+    },
+    {
+     "year": 2001,
+     "flats": 6517
+    },
+    {
+     "year": 2011,
+     "flats": 7827
+    },
+    {
+     "year": 2021,
+     "flats": 9427
+    }
+   ],
+   "mean_age_2000": 34.98,
+   "mean_age_2021": 42.02
+  },
+  {
+   "code": "529371",
+   "slug": "devinska-nova-ves",
+   "name": "Devínska Nová Ves",
+   "okres": "Bratislava IV",
+   "residents_2011": 15612,
+   "residents_2021": 17153,
+   "residents_growth": 1541,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 4051
+    },
+    {
+     "year": 1991,
+     "residents": 15223
+    },
+    {
+     "year": 2001,
+     "residents": 15502
+    },
+    {
+     "year": 2011,
+     "residents": 15612
+    },
+    {
+     "year": 2021,
+     "residents": 17153
+    }
+   ],
+   "flats_2011": 6162,
+   "flats_2021": 7677,
+   "flats_growth": 1515,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 1185
+    },
+    {
+     "year": 1991,
+     "flats": 4948
+    },
+    {
+     "year": 2001,
+     "flats": 5065
+    },
+    {
+     "year": 2011,
+     "flats": 6162
+    },
+    {
+     "year": 2021,
+     "flats": 7677
+    }
+   ],
+   "mean_age_2000": 31.13,
+   "mean_age_2021": 40.84
+  },
+  {
+   "code": "529419",
+   "slug": "lamac",
+   "name": "Lamač",
+   "okres": "Bratislava IV",
+   "residents_2011": 6670,
+   "residents_2021": 7789,
+   "residents_growth": 1119,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 7058
+    },
+    {
+     "year": 1991,
+     "residents": 7004
+    },
+    {
+     "year": 2001,
+     "residents": 6544
+    },
+    {
+     "year": 2011,
+     "residents": 6670
+    },
+    {
+     "year": 2021,
+     "residents": 7789
+    }
+   ],
+   "flats_2011": 3297,
+   "flats_2021": 3911,
+   "flats_growth": 614,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 2511
+    },
+    {
+     "year": 1991,
+     "flats": 2795
+    },
+    {
+     "year": 2001,
+     "flats": 2821
+    },
+    {
+     "year": 2011,
+     "flats": 3297
+    },
+    {
+     "year": 2021,
+     "flats": 3911
+    }
+   ],
+   "mean_age_2000": 41.48,
+   "mean_age_2021": 44.45
+  },
+  {
+   "code": "529427",
+   "slug": "zahorska-bystrica",
+   "name": "Záhorská Bystrica",
+   "okres": "Bratislava IV",
+   "residents_2011": 3395,
+   "residents_2021": 6541,
+   "residents_growth": 3146,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 2335
+    },
+    {
+     "year": 1991,
+     "residents": 1731
+    },
+    {
+     "year": 2001,
+     "residents": 2086
+    },
+    {
+     "year": 2011,
+     "residents": 3395
+    },
+    {
+     "year": 2021,
+     "residents": 6541
+    }
+   ],
+   "flats_2011": 1367,
+   "flats_2021": 3148,
+   "flats_growth": 1781,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 741
+    },
+    {
+     "year": 1991,
+     "flats": 619
+    },
+    {
+     "year": 2001,
+     "flats": 775
+    },
+    {
+     "year": 2011,
+     "flats": 1367
+    },
+    {
+     "year": 2021,
+     "flats": 3148
+    }
+   ],
+   "mean_age_2000": 41.35,
+   "mean_age_2021": 36.8
+  },
+  {
+   "code": "529362",
+   "slug": "vajnory",
+   "name": "Vajnory",
+   "okres": "Bratislava III",
+   "residents_2011": 5053,
+   "residents_2021": 6079,
+   "residents_growth": 1026,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 3551
+    },
+    {
+     "year": 1991,
+     "residents": 3384
+    },
+    {
+     "year": 2001,
+     "residents": 3828
+    },
+    {
+     "year": 2011,
+     "residents": 5053
+    },
+    {
+     "year": 2021,
+     "residents": 6079
+    }
+   ],
+   "flats_2011": 2203,
+   "flats_2021": 2897,
+   "flats_growth": 694,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 1056
+    },
+    {
+     "year": 1991,
+     "flats": 1084
+    },
+    {
+     "year": 2001,
+     "flats": 1466
+    },
+    {
+     "year": 2011,
+     "flats": 2203
+    },
+    {
+     "year": 2021,
+     "flats": 2897
+    }
+   ],
+   "mean_age_2000": 39.49,
+   "mean_age_2021": 41.42
+  },
+  {
+   "code": "529494",
+   "slug": "rusovce",
+   "name": "Rusovce",
+   "okres": "Bratislava V",
+   "residents_2011": 2845,
+   "residents_2021": 4388,
+   "residents_growth": 1543,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 2063
+    },
+    {
+     "year": 1991,
+     "residents": 1759
+    },
+    {
+     "year": 2001,
+     "residents": 1922
+    },
+    {
+     "year": 2011,
+     "residents": 2845
+    },
+    {
+     "year": 2021,
+     "residents": 4388
+    }
+   ],
+   "flats_2011": 977,
+   "flats_2021": 1693,
+   "flats_growth": 716,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 557
+    },
+    {
+     "year": 1991,
+     "flats": 542
+    },
+    {
+     "year": 2001,
+     "flats": 590
+    },
+    {
+     "year": 2011,
+     "flats": 977
+    },
+    {
+     "year": 2021,
+     "flats": 1693
+    }
+   ],
+   "mean_age_2000": 38.65,
+   "mean_age_2021": 39.8
+  },
+  {
+   "code": "529443",
+   "slug": "jarovce",
+   "name": "Jarovce",
+   "okres": "Bratislava V",
+   "residents_2011": 1438,
+   "residents_2021": 2706,
+   "residents_growth": 1268,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 1121
+    },
+    {
+     "year": 1991,
+     "residents": 1124
+    },
+    {
+     "year": 2001,
+     "residents": 1199
+    },
+    {
+     "year": 2011,
+     "residents": 1438
+    },
+    {
+     "year": 2021,
+     "residents": 2706
+    }
+   ],
+   "flats_2011": 498,
+   "flats_2021": 1023,
+   "flats_growth": 525,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 299
+    },
+    {
+     "year": 1991,
+     "flats": 320
+    },
+    {
+     "year": 2001,
+     "flats": 359
+    },
+    {
+     "year": 2011,
+     "flats": 498
+    },
+    {
+     "year": 2021,
+     "flats": 1023
+    }
+   ],
+   "mean_age_2000": 39.0,
+   "mean_age_2021": 37.34
+  },
+  {
+   "code": "529401",
+   "slug": "devin",
+   "name": "Devín",
+   "okres": "Bratislava IV",
+   "residents_2011": 1096,
+   "residents_2021": 1912,
+   "residents_growth": 816,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 1093
+    },
+    {
+     "year": 1991,
+     "residents": 771
+    },
+    {
+     "year": 2001,
+     "residents": 884
+    },
+    {
+     "year": 2011,
+     "residents": 1096
+    },
+    {
+     "year": 2021,
+     "residents": 1912
+    }
+   ],
+   "flats_2011": 392,
+   "flats_2021": 1110,
+   "flats_growth": 718,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 355
+    },
+    {
+     "year": 1991,
+     "flats": 280
+    },
+    {
+     "year": 2001,
+     "flats": 296
+    },
+    {
+     "year": 2011,
+     "flats": 392
+    },
+    {
+     "year": 2021,
+     "flats": 1110
+    }
+   ],
+   "mean_age_2000": 41.16,
+   "mean_age_2021": 39.06
+  },
+  {
+   "code": "529435",
+   "slug": "cunovo",
+   "name": "Čunovo",
+   "okres": "Bratislava V",
+   "residents_2011": 1010,
+   "residents_2021": 1635,
+   "residents_growth": 625,
+   "pop_series": [
+    {
+     "year": 1980,
+     "residents": 751
+    },
+    {
+     "year": 1991,
+     "residents": 816
+    },
+    {
+     "year": 2001,
+     "residents": 911
+    },
+    {
+     "year": 2011,
+     "residents": 1010
+    },
+    {
+     "year": 2021,
+     "residents": 1635
+    }
+   ],
+   "flats_2011": 326,
+   "flats_2021": 587,
+   "flats_growth": 261,
+   "flats_series": [
+    {
+     "year": 1980,
+     "flats": 213
+    },
+    {
+     "year": 1991,
+     "flats": 245
+    },
+    {
+     "year": 2001,
+     "flats": 296
+    },
+    {
+     "year": 2011,
+     "flats": 326
+    },
+    {
+     "year": 2021,
+     "flats": 587
+    }
+   ],
+   "mean_age_2000": 39.18,
+   "mean_age_2021": 38.47
+  }
+ ],
+ "city_flats": {
+  "date": "2020-09-30",
+  "total": 875,
+  "buildings": 60,
+  "rows": [
+   [
+    "Rezedova 3",
+    193
+   ],
+   [
+    "Tománkova 5,7",
+    95
+   ],
+   [
+    "Hany Meličkovej 11/A,B,C",
+    90
+   ],
+   [
+    "Kopčianska 88",
+    71
+   ],
+   [
+    "Budyšínska 1",
+    51
+   ],
+   [
+    "Ulica Ondreja Štefanka è.5",
+    48
+   ],
+   [
+    "Èeská 4",
+    38
+   ],
+   [
+    "Dvojkrížna 4,6",
+    35
+   ],
+   [
+    "Kopčianska 86",
+    35
+   ],
+   [
+    "Pribišova 8",
+    33
+   ],
+   [
+    "Hradská 140",
+    27
+   ],
+   [
+    "Bodrocká 44",
+    23
+   ],
+   [
+    "Podzáhradná 100 A,B",
+    18
+   ],
+   [
+    "Veternicova 12",
+    13
+   ],
+   [
+    "Panská 35-ideálne spoluvlastníctvo",
+    10
+   ],
+   [
+    "Pri Habánskom mlyne 8",
+    9
+   ],
+   [
+    "Vajanského č. 11",
+    6
+   ],
+   [
+    "J.Stanislava 49-55",
+    5
+   ],
+   [
+    "Jasovská 2,4",
+    5
+   ],
+   [
+    "Kozia 9",
+    4
+   ],
+   [
+    "Kúpelná 9",
+    4
+   ],
+   [
+    "Obchodná 29",
+    4
+   ],
+   [
+    "Hraničná 11",
+    3
+   ],
+   [
+    "J.Stanislava 39-47",
+    3
+   ],
+   [
+    "Jasovská 6,8",
+    3
+   ],
+   [
+    "Krajná 1-3",
+    3
+   ],
+   [
+    "Veternicova 13,15-19",
+    3
+   ],
+   [
+    "Gabčíkova 8,10",
+    2
+   ],
+   [
+    "Halkova 3",
+    2
+   ],
+   [
+    "Hrobákova 1",
+    2
+   ],
+   [
+    "Jasovská 1, 3",
+    2
+   ],
+   [
+    "Karloveská 3",
+    2
+   ],
+   [
+    "Nám.Hraničiarov 6/A 6/B",
+    2
+   ],
+   [
+    "Sinokvetna 25",
+    2
+   ],
+   [
+    "Sklabinská  14,16",
+    2
+   ],
+   [
+    "Slatinská  22,24",
+    2
+   ],
+   [
+    "¼.Fullu 17 - 21",
+    2
+   ],
+   [
+    "Bagarova 20",
+    1
+   ],
+   [
+    "Beňovského 6",
+    1
+   ],
+   [
+    "Bilikova 1 Cirkevna škola",
+    1
+   ],
+   [
+    "Cyprichová 92",
+    1
+   ],
+   [
+    "Dudvážska 6 ZŠ",
+    1
+   ],
+   [
+    "Gercenova 10",
+    1
+   ],
+   [
+    "Hrobákova 5",
+    1
+   ],
+   [
+    "Istrijska 22",
+    1
+   ],
+   [
+    "Karloveská 32",
+    1
+   ],
+   [
+    "M.C.Sklodovskej 1",
+    1
+   ],
+   [
+    "Nejedlého  5",
+    1
+   ],
+   [
+    "Osuského 12-16",
+    1
+   ],
+   [
+    "Osuského 18-22",
+    1
+   ],
+   [
+    "Plickova 9",
+    1
+   ],
+   [
+    "Rajčianska 14,16,18",
+    1
+   ],
+   [
+    "Rajčianska 8,10,12",
+    1
+   ],
+   [
+    "Sedlárska 8",
+    1
+   ],
+   [
+    "Sekulska 3",
+    1
+   ],
+   [
+    "Starhradská 5",
+    1
+   ],
+   [
+    "Uránová 2",
+    1
+   ],
+   [
+    "Uršulínska 6- služ.byt",
+    1
+   ],
+   [
+    "Znievska 26 MŠ",
+    1
+   ],
+   [
+    "Švantnerova 13",
+    1
+   ]
+  ]
+ },
+ "rows": {
+  "districts": 17,
+  "district_pop": 136,
+  "district_age": 34,
+  "ages_2021": 202,
+  "housing_stock": 136,
+  "population": 22,
+  "arrived": 44,
+  "left": 44,
+  "city_flats": 61
+ }
+}

@@ -1,0 +1,77 @@
+/* Only what this page adds to samosprava.css: charts by year, the 17-district map and the district table. */
+:root { --second: var(--t3); } /* the other series in a chart with two */
+.skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; background: var(--bg); padding: 8px; z-index: 2; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.intro { padding-block: 28px 44px; } h1 { margin-bottom: 18px; }
+main > section { border-top: 3px solid var(--ink); padding: 30px max(24px, calc((100% - 1120px) / 2)) 56px; }
+h2 { font-size: clamp(27px, 3.4vw, 40px); margin-bottom: 22px; } h3 { margin: 30px 0 8px; }
+p { max-width: 68ch; margin-bottom: 12px; } .lead { font-size: 20px; } .note { margin-top: 12px; }
+.figures { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 36px; margin: 32px 0 20px; }
+.figures div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.figures dt { color: var(--muted); font-size: 16px; } .figures dd { margin: 0; font: 900 44px/1.15 var(--display); }
+
+.key { gap: 2px 20px; margin-top: 0; } .key span::before { content: ""; display: inline-block; width: 14px; height: 14px; margin-right: 7px; vertical-align: -1px; background: var(--fill); }
+.a { --fill: var(--brand); } .b { --fill: var(--second); }
+.chart { position: relative; --plot: 230px; } .chart.low { --plot: 150px; } .chart ol { display: flex; gap: 6px; } .chart + p { margin-top: 14px; }
+.chart li { flex: 1; min-width: 0; text-align: center; } .chart li:hover .plot { background: var(--t7); }
+.plot { display: block; position: relative; height: var(--plot); border-bottom: 2px solid var(--ink); } .chart:has(.zero) .plot { border-bottom: 1px solid var(--line); }
+.plot i { position: absolute; left: 0; width: 100%; background: var(--fill); } .plot .half { width: 47%; } .plot .right { left: 53%; }
+.zero { position: absolute; z-index: 1; left: 0; right: 0; top: calc(var(--plot) * (1 - var(--zero))); border-top: 2px solid var(--ink); pointer-events: none; }
+.year { display: block; padding-top: 5px; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* The 17-district choropleth map. Stronger colour = higher value. */
+:root {
+  --c0: color-mix(in srgb, var(--brand) 22%, var(--bg)); --c1: color-mix(in srgb, var(--brand) 44%, var(--bg)); --c2: color-mix(in srgb, var(--brand) 68%, var(--bg)); --c3: var(--brand); --c4: color-mix(in srgb, var(--brand) 48%, var(--ink));
+  --ground: light-dark(#fafbfc, #171d24); --water: light-dark(#cfe3f1, #1b3142); --border: light-dark(#ffffff, #171d24);
+}
+.modes { border: 0; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; } .modes label { padding: 8px 14px; border: 1px solid var(--muted); border-radius: 4px; cursor: pointer; }
+.modes input { position: absolute; opacity: 0; width: 1px; height: 1px; padding: 0; } .modes label:has(:checked) { background: var(--brand); border-color: var(--brand); color: var(--on-brand); } .modes label:has(:focus-visible) { outline: 3px solid var(--brand); outline-offset: 3px; }
+.map { position: relative; border: 1px solid var(--line); overflow: hidden; background: var(--ground); }
+.map svg { display: block; width: 100%; max-height: 760px; user-select: none; --zoom: 1; }
+.map .water { fill: var(--water); stroke: none; pointer-events: none; }
+.district { stroke: var(--border); stroke-width: 2px; vector-effect: non-scaling-stroke; cursor: pointer; transition: opacity .15s; }
+.district:hover { opacity: .88; }
+.district.chosen { stroke: var(--ink); stroke-width: 4px; }
+[data-mode=flats] [data-f="0"], [data-mode=pop] [data-p="0"], [data-mode=age] [data-a="0"], [data-mode=schools] [data-sc="0"] { fill: var(--c0); }
+[data-mode=flats] [data-f="1"], [data-mode=pop] [data-p="1"], [data-mode=age] [data-a="1"], [data-mode=schools] [data-sc="1"] { fill: var(--c1); }
+[data-mode=flats] [data-f="2"], [data-mode=pop] [data-p="2"], [data-mode=age] [data-a="2"], [data-mode=schools] [data-sc="2"] { fill: var(--c2); }
+[data-mode=flats] [data-f="3"], [data-mode=pop] [data-p="3"], [data-mode=age] [data-a="3"], [data-mode=schools] [data-sc="3"] { fill: var(--c3); }
+[data-mode=flats] [data-f="4"], [data-mode=pop] [data-p="4"], [data-mode=age] [data-a="4"], [data-mode=schools] [data-sc="4"] { fill: var(--c4); }
+.map text { font-size: calc(18px / var(--zoom)); font-weight: 600; fill: var(--ink); text-anchor: middle; paint-order: stroke; stroke: var(--ground); stroke-width: calc(4.5px / var(--zoom)); pointer-events: none; }
+.zoom { position: absolute; right: 10px; top: 10px; display: grid; gap: 6px; } .zoom button { width: 44px; height: 44px; padding: 0; font-size: 22px; line-height: 1; } .zoom button:disabled { opacity: .35; cursor: default; }
+.picked { margin: 12px 0 8px; font-weight: 700; min-height: 1.5em; }
+.legend { display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 15px; color: var(--muted); max-width: none; } .legend[hidden] { display: none; }
+.legend i { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; background: var(--fill); } .c0 { --fill: var(--c0); } .c1 { --fill: var(--c1); } .c2 { --fill: var(--c2); } .c3 { --fill: var(--c3); } .c4 { --fill: var(--c4); }
+
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; } th { font-weight: 600; } thead th { color: var(--muted); font-size: 15px; font-weight: 500; vertical-align: bottom; }
+th, td { text-align: right; padding: 11px 0 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; } :is(th, td):first-child { text-align: left; padding-left: 0; }
+.districts td:first-child { overflow-wrap: anywhere; }
+details { margin-top: 14px; } summary { cursor: pointer; color: var(--brand); } .scroll { overflow-x: auto; } .numbers { margin-top: 8px; min-width: 560px; }
+.meta { display: block; color: var(--muted); font-size: 14px; }
+.ages { margin-top: 18px; } .ages li { display: grid; grid-template-columns: 84px 1fr 64px; gap: 12px; align-items: center; padding: 3px 0; } .ages b { text-align: right; font-weight: 400; font-variant-numeric: tabular-nums; }
+.bars { margin-top: 18px; } .bars li { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) 128px; gap: 12px; align-items: center; padding: 5px 0; } .bars b { text-align: right; font-weight: 400; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.track { height: 18px; background: var(--t7); } .track i { display: block; height: 100%; background: var(--brand); }
+form { display: flex; flex-wrap: wrap; gap: 12px 16px; margin-bottom: 14px; } form label { font-size: 15px; flex: 1 1 200px; } form label:first-child { flex-grow: 3; }
+input, select, button { font: inherit; min-height: 48px; padding: 0 14px; border: 1px solid var(--muted); border-radius: 4px; background: var(--bg); color: var(--ink); } form :is(input, select) { display: block; width: 100%; margin-top: 3px; }
+button { background: var(--brand); border-color: var(--brand); color: var(--on-brand); font-weight: 700; cursor: pointer; }
+.text ul { list-style: disc; padding-left: 20px; margin-bottom: 12px; } .text li { max-width: 68ch; margin-bottom: 8px; }
+.site-foot p { margin: 0; }
+.site-head .name a { color: inherit; text-decoration: none; }
+.crumb { font-size: 16px; color: var(--muted); margin-bottom: 10px; }
+.locator-grid { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: 28px 36px; align-items: start; }
+.locator svg { display: block; width: 100%; height: auto; }
+.loc-other { fill: var(--t7); stroke: var(--bg); stroke-width: 2px; vector-effect: non-scaling-stroke; transition: fill .15s; }
+.loc-other:hover { fill: var(--t4); }
+.loc-active { fill: var(--brand); stroke: var(--ink); stroke-width: 3px; vector-effect: non-scaling-stroke; }
+.district-links { display: flex; flex-wrap: wrap; gap: 8px 10px; }
+.district-links a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; font-size: 15px; }
+.district-links a:hover { border-color: var(--brand); background: var(--t7); }
+.district-links a[aria-current="page"] { background: var(--brand); border-color: var(--brand); color: var(--on-brand); font-weight: 700; }
+@media (max-width: 760px) {
+  .locator-grid { grid-template-columns: 1fr; }
+  main > section { padding-block: 22px 40px; } .intro { padding-block: 14px 32px; } .lead { font-size: 18px; } .figures { grid-template-columns: 1fr; gap: 14px; }
+  .chart { --plot: 180px; } .chart ol { gap: 2px; } .year { font-size: 12px; } .year span { display: none; } .chart li:nth-last-child(even) .year { visibility: hidden; }
+  .map text { font-size: calc(24px / var(--zoom)); stroke-width: calc(6px / var(--zoom)); } .modes label { padding: 8px 10px; font-size: 16px; }
+  .bars li { grid-template-columns: minmax(0, 1fr) 118px; gap: 2px 12px; } .bars .track { grid-row: 2; grid-column: 1 / -1; }
+  th, td { padding-left: 10px; font-size: 15px; }
+}

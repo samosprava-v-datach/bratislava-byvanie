@@ -1,0 +1,3027 @@
+{
+ "year": 2026,
+ "series": [
+  {
+   "year": 2018,
+   "capacity": 15761,
+   "children": 15324,
+   "applied": null,
+   "refused": 4140
+  },
+  {
+   "year": 2019,
+   "capacity": 16219,
+   "children": 15662,
+   "applied": null,
+   "refused": 5128
+  },
+  {
+   "year": 2020,
+   "capacity": 16608,
+   "children": 15983,
+   "applied": null,
+   "refused": 7057
+  },
+  {
+   "year": 2021,
+   "capacity": 16985,
+   "children": 16332,
+   "applied": 15267,
+   "refused": 6568
+  },
+  {
+   "year": 2022,
+   "capacity": 18153,
+   "children": 17274,
+   "applied": 15042,
+   "refused": 6314
+  },
+  {
+   "year": 2023,
+   "capacity": 18540,
+   "children": 17467,
+   "applied": 14738,
+   "refused": 6104
+  },
+  {
+   "year": 2024,
+   "capacity": 19044,
+   "children": 17250,
+   "applied": 12877,
+   "refused": 4062
+  },
+  {
+   "year": 2025,
+   "capacity": 19459,
+   "children": 16977,
+   "applied": 11127,
+   "refused": 3655
+  }
+ ],
+ "series_by_district": {
+  "Staré Mesto": [
+   {
+    "year": 2018,
+    "capacity": 1717,
+    "children": 1663,
+    "applied": null,
+    "refused": 136
+   },
+   {
+    "year": 2019,
+    "capacity": 1737,
+    "children": 1684,
+    "applied": null,
+    "refused": 139
+   },
+   {
+    "year": 2020,
+    "capacity": 1928,
+    "children": 1832,
+    "applied": null,
+    "refused": 158
+   },
+   {
+    "year": 2021,
+    "capacity": 2069,
+    "children": 1967,
+    "applied": 1979,
+    "refused": 541
+   },
+   {
+    "year": 2022,
+    "capacity": 2222,
+    "children": 2110,
+    "applied": 1797,
+    "refused": 504
+   },
+   {
+    "year": 2023,
+    "capacity": 2139,
+    "children": 2059,
+    "applied": 1521,
+    "refused": 425
+   },
+   {
+    "year": 2024,
+    "capacity": 2163,
+    "children": 2053,
+    "applied": 1694,
+    "refused": 510
+   },
+   {
+    "year": 2025,
+    "capacity": 2185,
+    "children": 1952,
+    "applied": 1429,
+    "refused": 316
+   }
+  ],
+  "Podunajské Biskupice": [
+   {
+    "year": 2018,
+    "capacity": 879,
+    "children": 870,
+    "applied": null,
+    "refused": 57
+   },
+   {
+    "year": 2019,
+    "capacity": 917,
+    "children": 899,
+    "applied": null,
+    "refused": 158
+   },
+   {
+    "year": 2020,
+    "capacity": 932,
+    "children": 883,
+    "applied": null,
+    "refused": 274
+   },
+   {
+    "year": 2021,
+    "capacity": 639,
+    "children": 902,
+    "applied": 692,
+    "refused": 300
+   },
+   {
+    "year": 2022,
+    "capacity": 951,
+    "children": 913,
+    "applied": 537,
+    "refused": 293
+   },
+   {
+    "year": 2023,
+    "capacity": 972,
+    "children": 916,
+    "applied": 700,
+    "refused": 230
+   },
+   {
+    "year": 2024,
+    "capacity": 952,
+    "children": 896,
+    "applied": 549,
+    "refused": 94
+   },
+   {
+    "year": 2025,
+    "capacity": 1001,
+    "children": 920,
+    "applied": 458,
+    "refused": 107
+   }
+  ],
+  "Ružinov": [
+   {
+    "year": 2018,
+    "capacity": 2649,
+    "children": 2583,
+    "applied": null,
+    "refused": 971
+   },
+   {
+    "year": 2019,
+    "capacity": 2739,
+    "children": 2629,
+    "applied": null,
+    "refused": 1044
+   },
+   {
+    "year": 2020,
+    "capacity": 2836,
+    "children": 2694,
+    "applied": null,
+    "refused": 1673
+   },
+   {
+    "year": 2021,
+    "capacity": 2774,
+    "children": 2659,
+    "applied": 3654,
+    "refused": 2267
+   },
+   {
+    "year": 2022,
+    "capacity": 2897,
+    "children": 2890,
+    "applied": 3239,
+    "refused": 2034
+   },
+   {
+    "year": 2023,
+    "capacity": 2952,
+    "children": 2996,
+    "applied": 3275,
+    "refused": 2030
+   },
+   {
+    "year": 2024,
+    "capacity": 3188,
+    "children": 3012,
+    "applied": 2583,
+    "refused": 746
+   },
+   {
+    "year": 2025,
+    "capacity": 3334,
+    "children": 3035,
+    "applied": 2179,
+    "refused": 894
+   }
+  ],
+  "Vrakuňa": [
+   {
+    "year": 2018,
+    "capacity": 560,
+    "children": 558,
+    "applied": null,
+    "refused": 30
+   },
+   {
+    "year": 2019,
+    "capacity": 573,
+    "children": 561,
+    "applied": null,
+    "refused": 107
+   },
+   {
+    "year": 2020,
+    "capacity": 603,
+    "children": 573,
+    "applied": null,
+    "refused": 60
+   },
+   {
+    "year": 2021,
+    "capacity": 614,
+    "children": 568,
+    "applied": 454,
+    "refused": 140
+   },
+   {
+    "year": 2022,
+    "capacity": 506,
+    "children": 570,
+    "applied": 468,
+    "refused": 213
+   },
+   {
+    "year": 2023,
+    "capacity": 596,
+    "children": 566,
+    "applied": 444,
+    "refused": 170
+   },
+   {
+    "year": 2024,
+    "capacity": 601,
+    "children": 558,
+    "applied": 395,
+    "refused": 153
+   },
+   {
+    "year": 2025,
+    "capacity": 568,
+    "children": 545,
+    "applied": 300,
+    "refused": 73
+   }
+  ],
+  "Nové Mesto": [
+   {
+    "year": 2018,
+    "capacity": 1304,
+    "children": 1295,
+    "applied": null,
+    "refused": 577
+   },
+   {
+    "year": 2019,
+    "capacity": 1288,
+    "children": 1268,
+    "applied": null,
+    "refused": 529
+   },
+   {
+    "year": 2020,
+    "capacity": 1228,
+    "children": 1213,
+    "applied": null,
+    "refused": 832
+   },
+   {
+    "year": 2021,
+    "capacity": 1350,
+    "children": 1293,
+    "applied": 1896,
+    "refused": 1269
+   },
+   {
+    "year": 2022,
+    "capacity": 1375,
+    "children": 1344,
+    "applied": 1768,
+    "refused": 1098
+   },
+   {
+    "year": 2023,
+    "capacity": 1549,
+    "children": 1437,
+    "applied": 2041,
+    "refused": 1314
+   },
+   {
+    "year": 2024,
+    "capacity": 1621,
+    "children": 1435,
+    "applied": 1526,
+    "refused": 756
+   },
+   {
+    "year": 2025,
+    "capacity": 1672,
+    "children": 1431,
+    "applied": 1756,
+    "refused": 926
+   }
+  ],
+  "Rača": [
+   {
+    "year": 2018,
+    "capacity": 749,
+    "children": 734,
+    "applied": null,
+    "refused": 315
+   },
+   {
+    "year": 2019,
+    "capacity": 783,
+    "children": 729,
+    "applied": null,
+    "refused": 704
+   },
+   {
+    "year": 2020,
+    "capacity": 788,
+    "children": 814,
+    "applied": null,
+    "refused": 1096
+   },
+   {
+    "year": 2021,
+    "capacity": 877,
+    "children": 811,
+    "applied": 1346,
+    "refused": 650
+   },
+   {
+    "year": 2022,
+    "capacity": 925,
+    "children": 863,
+    "applied": 1167,
+    "refused": 749
+   },
+   {
+    "year": 2023,
+    "capacity": 928,
+    "children": 883,
+    "applied": 1060,
+    "refused": 640
+   },
+   {
+    "year": 2024,
+    "capacity": 1063,
+    "children": 874,
+    "applied": 762,
+    "refused": 315
+   },
+   {
+    "year": 2025,
+    "capacity": 1063,
+    "children": 882,
+    "applied": 514,
+    "refused": 204
+   }
+  ],
+  "Vajnory": [
+   {
+    "year": 2018,
+    "capacity": 240,
+    "children": 236,
+    "applied": null,
+    "refused": 27
+   },
+   {
+    "year": 2019,
+    "capacity": 240,
+    "children": 239,
+    "applied": null,
+    "refused": 36
+   },
+   {
+    "year": 2020,
+    "capacity": 240,
+    "children": 240,
+    "applied": null,
+    "refused": 73
+   },
+   {
+    "year": 2021,
+    "capacity": 240,
+    "children": 241,
+    "applied": 165,
+    "refused": 69
+   },
+   {
+    "year": 2022,
+    "capacity": 240,
+    "children": 240,
+    "applied": 185,
+    "refused": 87
+   },
+   {
+    "year": 2023,
+    "capacity": 235,
+    "children": 228,
+    "applied": 135,
+    "refused": 46
+   },
+   {
+    "year": 2024,
+    "capacity": 235,
+    "children": 223,
+    "applied": 131,
+    "refused": 33
+   },
+   {
+    "year": 2025,
+    "capacity": 239,
+    "children": 233,
+    "applied": 106,
+    "refused": 5
+   }
+  ],
+  "Devínska Nová Ves": [
+   {
+    "year": 2018,
+    "capacity": 790,
+    "children": 790,
+    "applied": null,
+    "refused": 19
+   },
+   {
+    "year": 2019,
+    "capacity": 790,
+    "children": 790,
+    "applied": null,
+    "refused": 16
+   },
+   {
+    "year": 2020,
+    "capacity": 780,
+    "children": 780,
+    "applied": null,
+    "refused": 16
+   },
+   {
+    "year": 2021,
+    "capacity": 762,
+    "children": 757,
+    "applied": 316,
+    "refused": 50
+   },
+   {
+    "year": 2022,
+    "capacity": 788,
+    "children": 718,
+    "applied": 315,
+    "refused": 50
+   },
+   {
+    "year": 2023,
+    "capacity": 788,
+    "children": 720,
+    "applied": 385,
+    "refused": 103
+   },
+   {
+    "year": 2024,
+    "capacity": 765,
+    "children": 677,
+    "applied": 265,
+    "refused": 70
+   },
+   {
+    "year": 2025,
+    "capacity": 695,
+    "children": 605,
+    "applied": 201,
+    "refused": 5
+   }
+  ],
+  "Dúbravka": [
+   {
+    "year": 2018,
+    "capacity": 1273,
+    "children": 1224,
+    "applied": null,
+    "refused": 37
+   },
+   {
+    "year": 2019,
+    "capacity": 1321,
+    "children": 1251,
+    "applied": null,
+    "refused": 28
+   },
+   {
+    "year": 2020,
+    "capacity": 1334,
+    "children": 1270,
+    "applied": null,
+    "refused": 121
+   },
+   {
+    "year": 2021,
+    "capacity": 1351,
+    "children": 1230,
+    "applied": 686,
+    "refused": 147
+   },
+   {
+    "year": 2022,
+    "capacity": 1391,
+    "children": 1269,
+    "applied": 705,
+    "refused": 54
+   },
+   {
+    "year": 2023,
+    "capacity": 1433,
+    "children": 1287,
+    "applied": 729,
+    "refused": 76
+   },
+   {
+    "year": 2024,
+    "capacity": 1420,
+    "children": 1265,
+    "applied": 643,
+    "refused": 107
+   },
+   {
+    "year": 2025,
+    "capacity": 1414,
+    "children": 1231,
+    "applied": 592,
+    "refused": 67
+   }
+  ],
+  "Karlova Ves": [
+   {
+    "year": 2018,
+    "capacity": 1039,
+    "children": 985,
+    "applied": null,
+    "refused": 60
+   },
+   {
+    "year": 2019,
+    "capacity": 1060,
+    "children": 1001,
+    "applied": null,
+    "refused": 43
+   },
+   {
+    "year": 2020,
+    "capacity": 1057,
+    "children": 1015,
+    "applied": null,
+    "refused": 78
+   },
+   {
+    "year": 2021,
+    "capacity": 1103,
+    "children": 984,
+    "applied": 720,
+    "refused": 98
+   },
+   {
+    "year": 2022,
+    "capacity": 1168,
+    "children": 1081,
+    "applied": 874,
+    "refused": 72
+   },
+   {
+    "year": 2023,
+    "capacity": 1233,
+    "children": 1134,
+    "applied": 843,
+    "refused": 175
+   },
+   {
+    "year": 2024,
+    "capacity": 1275,
+    "children": 1188,
+    "applied": 789,
+    "refused": 181
+   },
+   {
+    "year": 2025,
+    "capacity": 1358,
+    "children": 1201,
+    "applied": 654,
+    "refused": 143
+   }
+  ],
+  "Devín": [
+   {
+    "year": 2018,
+    "capacity": 30,
+    "children": 30,
+    "applied": null,
+    "refused": 29
+   },
+   {
+    "year": 2019,
+    "capacity": 57,
+    "children": 48,
+    "applied": null,
+    "refused": 3
+   },
+   {
+    "year": 2020,
+    "capacity": 57,
+    "children": 57,
+    "applied": null,
+    "refused": 5
+   },
+   {
+    "year": 2021,
+    "capacity": 57,
+    "children": 57,
+    "applied": 37,
+    "refused": 8
+   },
+   {
+    "year": 2022,
+    "capacity": 57,
+    "children": 54,
+    "applied": 26,
+    "refused": 0
+   },
+   {
+    "year": 2023,
+    "capacity": 57,
+    "children": 49,
+    "applied": 40,
+    "refused": 4
+   },
+   {
+    "year": 2024,
+    "capacity": 57,
+    "children": 50,
+    "applied": 18,
+    "refused": 0
+   },
+   {
+    "year": 2025,
+    "capacity": 57,
+    "children": 53,
+    "applied": 20,
+    "refused": 0
+   }
+  ],
+  "Lamač": [
+   {
+    "year": 2018,
+    "capacity": 310,
+    "children": 308,
+    "applied": null,
+    "refused": 75
+   },
+   {
+    "year": 2019,
+    "capacity": 336,
+    "children": 321,
+    "applied": null,
+    "refused": 42
+   },
+   {
+    "year": 2020,
+    "capacity": 345,
+    "children": 318,
+    "applied": null,
+    "refused": 114
+   },
+   {
+    "year": 2021,
+    "capacity": 378,
+    "children": 346,
+    "applied": 223,
+    "refused": 90
+   },
+   {
+    "year": 2022,
+    "capacity": 400,
+    "children": 387,
+    "applied": 244,
+    "refused": 112
+   },
+   {
+    "year": 2023,
+    "capacity": 401,
+    "children": 385,
+    "applied": 203,
+    "refused": 54
+   },
+   {
+    "year": 2024,
+    "capacity": 389,
+    "children": 367,
+    "applied": 193,
+    "refused": 58
+   },
+   {
+    "year": 2025,
+    "capacity": 415,
+    "children": 368,
+    "applied": 180,
+    "refused": 38
+   }
+  ],
+  "Záhorská Bystrica": [
+   {
+    "year": 2018,
+    "capacity": 204,
+    "children": 204,
+    "applied": null,
+    "refused": 133
+   },
+   {
+    "year": 2019,
+    "capacity": 252,
+    "children": 246,
+    "applied": null,
+    "refused": 105
+   },
+   {
+    "year": 2020,
+    "capacity": 245,
+    "children": 250,
+    "applied": null,
+    "refused": 122
+   },
+   {
+    "year": 2021,
+    "capacity": 301,
+    "children": 292,
+    "applied": 248,
+    "refused": 142
+   },
+   {
+    "year": 2022,
+    "capacity": 314,
+    "children": 278,
+    "applied": 259,
+    "refused": 128
+   },
+   {
+    "year": 2023,
+    "capacity": 349,
+    "children": 331,
+    "applied": 296,
+    "refused": 139
+   },
+   {
+    "year": 2024,
+    "capacity": 316,
+    "children": 296,
+    "applied": 265,
+    "refused": 136
+   },
+   {
+    "year": 2025,
+    "capacity": 351,
+    "children": 306,
+    "applied": 227,
+    "refused": 117
+   }
+  ],
+  "Čunovo": [
+   {
+    "year": 2018,
+    "capacity": 80,
+    "children": 77,
+    "applied": null,
+    "refused": 26
+   },
+   {
+    "year": 2019,
+    "capacity": 79,
+    "children": 77,
+    "applied": null,
+    "refused": 34
+   },
+   {
+    "year": 2020,
+    "capacity": 76,
+    "children": 76,
+    "applied": null,
+    "refused": 0
+   },
+   {
+    "year": 2021,
+    "capacity": 76,
+    "children": 74,
+    "applied": 66,
+    "refused": 26
+   },
+   {
+    "year": 2022,
+    "capacity": 148,
+    "children": 141,
+    "applied": 207,
+    "refused": 81
+   },
+   {
+    "year": 2023,
+    "capacity": 153,
+    "children": 148,
+    "applied": 122,
+    "refused": 77
+   },
+   {
+    "year": 2024,
+    "capacity": 153,
+    "children": 152,
+    "applied": 115,
+    "refused": 58
+   },
+   {
+    "year": 2025,
+    "capacity": 153,
+    "children": 148,
+    "applied": 88,
+    "refused": 36
+   }
+  ],
+  "Jarovce": [
+   {
+    "year": 2018,
+    "capacity": 110,
+    "children": 108,
+    "applied": null,
+    "refused": 30
+   },
+   {
+    "year": 2019,
+    "capacity": 118,
+    "children": 117,
+    "applied": null,
+    "refused": 41
+   },
+   {
+    "year": 2020,
+    "capacity": 118,
+    "children": 110,
+    "applied": null,
+    "refused": 62
+   },
+   {
+    "year": 2021,
+    "capacity": 108,
+    "children": 108,
+    "applied": 103,
+    "refused": 67
+   },
+   {
+    "year": 2022,
+    "capacity": 108,
+    "children": 107,
+    "applied": 76,
+    "refused": 31
+   },
+   {
+    "year": 2023,
+    "capacity": 104,
+    "children": 104,
+    "applied": 70,
+    "refused": 28
+   },
+   {
+    "year": 2024,
+    "capacity": 254,
+    "children": 154,
+    "applied": 110,
+    "refused": 16
+   },
+   {
+    "year": 2025,
+    "capacity": 268,
+    "children": 162,
+    "applied": 77,
+    "refused": 8
+   }
+  ],
+  "Petržalka": [
+   {
+    "year": 2018,
+    "capacity": 3707,
+    "children": 3539,
+    "applied": null,
+    "refused": 1574
+   },
+   {
+    "year": 2019,
+    "capacity": 3809,
+    "children": 3683,
+    "applied": null,
+    "refused": 2044
+   },
+   {
+    "year": 2020,
+    "capacity": 3921,
+    "children": 3738,
+    "applied": null,
+    "refused": 2302
+   },
+   {
+    "year": 2021,
+    "capacity": 4126,
+    "children": 3884,
+    "applied": 2539,
+    "refused": 668
+   },
+   {
+    "year": 2022,
+    "capacity": 4503,
+    "children": 4157,
+    "applied": 3050,
+    "refused": 769
+   },
+   {
+    "year": 2023,
+    "capacity": 4431,
+    "children": 4068,
+    "applied": 2759,
+    "refused": 558
+   },
+   {
+    "year": 2024,
+    "capacity": 4432,
+    "children": 3913,
+    "applied": 2762,
+    "refused": 805
+   },
+   {
+    "year": 2025,
+    "capacity": 4526,
+    "children": 3756,
+    "applied": 2264,
+    "refused": 703
+   }
+  ],
+  "Rusovce": [
+   {
+    "year": 2018,
+    "capacity": 120,
+    "children": 120,
+    "applied": null,
+    "refused": 44
+   },
+   {
+    "year": 2019,
+    "capacity": 120,
+    "children": 119,
+    "applied": null,
+    "refused": 55
+   },
+   {
+    "year": 2020,
+    "capacity": 120,
+    "children": 120,
+    "applied": null,
+    "refused": 71
+   },
+   {
+    "year": 2021,
+    "capacity": 160,
+    "children": 159,
+    "applied": 143,
+    "refused": 36
+   },
+   {
+    "year": 2022,
+    "capacity": 160,
+    "children": 152,
+    "applied": 125,
+    "refused": 39
+   },
+   {
+    "year": 2023,
+    "capacity": 220,
+    "children": 156,
+    "applied": 115,
+    "refused": 35
+   },
+   {
+    "year": 2024,
+    "capacity": 160,
+    "children": 137,
+    "applied": 77,
+    "refused": 24
+   },
+   {
+    "year": 2025,
+    "capacity": 160,
+    "children": 149,
+    "applied": 82,
+    "refused": 13
+   }
+  ]
+ },
+ "kindergartens": [
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Linzbothova 9847/18",
+   "founder": "mestská",
+   "children": 387
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Estónska 5207/3",
+   "founder": "mestská",
+   "children": 329
+  },
+  {
+   "district": "Ružinov",
+   "address": "Stálicová 2",
+   "founder": "mestská",
+   "children": 313
+  },
+  {
+   "district": "Devínska Nová Ves",
+   "address": "Milana Marečka 20",
+   "founder": "mestská",
+   "children": 304
+  },
+  {
+   "district": "Devínska Nová Ves",
+   "address": "Pavla Horova 3",
+   "founder": "mestská",
+   "children": 299
+  },
+  {
+   "district": "Ružinov",
+   "address": "Pivonková 9",
+   "founder": "mestská",
+   "children": 290
+  },
+  {
+   "district": "Vrakuňa",
+   "address": "Kaméliová 10",
+   "founder": "mestská",
+   "children": 250
+  },
+  {
+   "district": "Ružinov",
+   "address": "Piesočná 2",
+   "founder": "mestská",
+   "children": 246
+  },
+  {
+   "district": "Ružinov",
+   "address": "Velehradská 24",
+   "founder": "mestská",
+   "children": 221
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Gajova 21",
+   "founder": "súkromná",
+   "children": 221
+  },
+  {
+   "district": "Záhorská Bystrica",
+   "address": "Hargašova 7",
+   "founder": "mestská",
+   "children": 208
+  },
+  {
+   "district": "Lamač",
+   "address": "Heyrovského 4",
+   "founder": "mestská",
+   "children": 203
+  },
+  {
+   "district": "Ružinov",
+   "address": "Chlumeckého 12",
+   "founder": "cirkevná",
+   "children": 198
+  },
+  {
+   "district": "Vajnory",
+   "address": "Koniarkova 9",
+   "founder": "mestská",
+   "children": 195
+  },
+  {
+   "district": "Petržalka",
+   "address": "Vyšehradská 12",
+   "founder": "súkromná",
+   "children": 190
+  },
+  {
+   "district": "Ružinov",
+   "address": "Prešovská 28",
+   "founder": "mestská",
+   "children": 186
+  },
+  {
+   "district": "Ružinov",
+   "address": "Západná 2",
+   "founder": "mestská",
+   "children": 175
+  },
+  {
+   "district": "Petržalka",
+   "address": "Bohrova 1",
+   "founder": "mestská",
+   "children": 170
+  },
+  {
+   "district": "Ružinov",
+   "address": "Medzilaborecká 4",
+   "founder": "mestská",
+   "children": 165
+  },
+  {
+   "district": "Petržalka",
+   "address": "Lietavská 1",
+   "founder": "mestská",
+   "children": 161
+  },
+  {
+   "district": "Petržalka",
+   "address": "Turnianska 6",
+   "founder": "mestská",
+   "children": 161
+  },
+  {
+   "district": "Ružinov",
+   "address": "Miletičova 37",
+   "founder": "mestská",
+   "children": 159
+  },
+  {
+   "district": "Ružinov",
+   "address": "Šťastná 26",
+   "founder": "mestská",
+   "children": 158
+  },
+  {
+   "district": "Ružinov",
+   "address": "Bancíkovej 2",
+   "founder": "mestská",
+   "children": 156
+  },
+  {
+   "district": "Vrakuňa",
+   "address": "Kríková 20",
+   "founder": "mestská",
+   "children": 152
+  },
+  {
+   "district": "Petržalka",
+   "address": "Žltá 13/A",
+   "founder": "súkromná",
+   "children": 151
+  },
+  {
+   "district": "Petržalka",
+   "address": "Röntgenova 16",
+   "founder": "mestská",
+   "children": 149
+  },
+  {
+   "district": "Petržalka",
+   "address": "Strečnianska 2",
+   "founder": "mestská",
+   "children": 147
+  },
+  {
+   "district": "Vrakuňa",
+   "address": "Bodvianska 4",
+   "founder": "mestská",
+   "children": 144
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Kolískova 14",
+   "founder": "mestská",
+   "children": 142
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Borská 4",
+   "founder": "mestská",
+   "children": 137
+  },
+  {
+   "district": "Petržalka",
+   "address": "Bzovícka 6",
+   "founder": "mestská",
+   "children": 137
+  },
+  {
+   "district": "Petržalka",
+   "address": "Vyšehradská 17",
+   "founder": "mestská",
+   "children": 134
+  },
+  {
+   "district": "Petržalka",
+   "address": "Iľjušinova 1",
+   "founder": "mestská",
+   "children": 133
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Majerníkova 11",
+   "founder": "mestská",
+   "children": 130
+  },
+  {
+   "district": "Ružinov",
+   "address": "Exnárova 6",
+   "founder": "mestská",
+   "children": 130
+  },
+  {
+   "district": "Petržalka",
+   "address": "Pifflova 10",
+   "founder": "mestská",
+   "children": 129
+  },
+  {
+   "district": "Petržalka",
+   "address": "Ševčenkova 35",
+   "founder": "mestská",
+   "children": 126
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Letná 7",
+   "founder": "mestská",
+   "children": 119
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Gorazdova 6",
+   "founder": "mestská",
+   "children": 117
+  },
+  {
+   "district": "Ružinov",
+   "address": "Vlčie hrdlo 50",
+   "founder": "súkromná",
+   "children": 112
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Šulekova 35",
+   "founder": "mestská",
+   "children": 112
+  },
+  {
+   "district": "Rusovce",
+   "address": "Kovácsova 465",
+   "founder": "mestská",
+   "children": 109
+  },
+  {
+   "district": "Rača",
+   "address": "Barónka 17",
+   "founder": "mestská",
+   "children": 107
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Jeséniova 61",
+   "founder": "mestská",
+   "children": 106
+  },
+  {
+   "district": "Rača",
+   "address": "Hubeného 25",
+   "founder": "mestská",
+   "children": 105
+  },
+  {
+   "district": "Jarovce",
+   "address": "Trnková 2",
+   "founder": "mestská",
+   "children": 104
+  },
+  {
+   "district": "Rača",
+   "address": "Gelnická 34",
+   "founder": "mestská",
+   "children": 100
+  },
+  {
+   "district": "Petržalka",
+   "address": "Lachova 31",
+   "founder": "mestská",
+   "children": 98
+  },
+  {
+   "district": "Petržalka",
+   "address": "Šustekova 33",
+   "founder": "mestská",
+   "children": 96
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Bárdošova 2724/33",
+   "founder": "súkromná",
+   "children": 93
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Teplická 2397/5B",
+   "founder": "mestská",
+   "children": 93
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Sekurisova 10",
+   "founder": "mestská",
+   "children": 92
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Cabanova 44",
+   "founder": "mestská",
+   "children": 91
+  },
+  {
+   "district": "Rača",
+   "address": "Novohorská 7487/1",
+   "founder": "mestská",
+   "children": 91
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Ďumbierska 3G",
+   "founder": "súkromná",
+   "children": 90
+  },
+  {
+   "district": "Rača",
+   "address": "Tbiliská 2",
+   "founder": "mestská",
+   "children": 90
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Šancová 65",
+   "founder": "mestská",
+   "children": 89
+  },
+  {
+   "district": "Petržalka",
+   "address": "Lachova 33",
+   "founder": "cirkevná",
+   "children": 89
+  },
+  {
+   "district": "Rača",
+   "address": "Plickova 16",
+   "founder": "mestská",
+   "children": 89
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Ľudovíta Fullu 12",
+   "founder": "mestská",
+   "children": 88
+  },
+  {
+   "district": "Petržalka",
+   "address": "Haanova 9",
+   "founder": "mestská",
+   "children": 86
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Bullova 2",
+   "founder": "mestská",
+   "children": 85
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Fedákova 1",
+   "founder": "mestská",
+   "children": 85
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Ožvoldíkova 15",
+   "founder": "mestská",
+   "children": 85
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Pri kríži 2",
+   "founder": "mestská",
+   "children": 85
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Ušiakova 1",
+   "founder": "mestská",
+   "children": 85
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Švantnerova 1",
+   "founder": "mestská",
+   "children": 84
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Ladislava Sáru 3",
+   "founder": "mestská",
+   "children": 84
+  },
+  {
+   "district": "Petržalka",
+   "address": "Bulíkova 25",
+   "founder": "mestská",
+   "children": 84
+  },
+  {
+   "district": "Petržalka",
+   "address": "Rovniankova 8",
+   "founder": "mestská",
+   "children": 83
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Nedbalova 4",
+   "founder": "cirkevná",
+   "children": 83
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Legerského 18",
+   "founder": "mestská",
+   "children": 82
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Pionierska 12/A",
+   "founder": "mestská",
+   "children": 82
+  },
+  {
+   "district": "Petržalka",
+   "address": "Turnianska 10",
+   "founder": "mestská",
+   "children": 82
+  },
+  {
+   "district": "Petržalka",
+   "address": "Jankolova 8",
+   "founder": "mestská",
+   "children": 81
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Šuňavcova 13",
+   "founder": "mestská",
+   "children": 80
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Damborského 3",
+   "founder": "mestská",
+   "children": 78
+  },
+  {
+   "district": "Petržalka",
+   "address": "Fedinova 7",
+   "founder": "mestská",
+   "children": 78
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Pod Rovnicami 1",
+   "founder": "mestská",
+   "children": 77
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Dudvážska 6",
+   "founder": "súkromná",
+   "children": 77
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Timravina 8",
+   "founder": "mestská",
+   "children": 77
+  },
+  {
+   "district": "Záhorská Bystrica",
+   "address": "Sv. Pia X. 1/A",
+   "founder": "cirkevná",
+   "children": 77
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Kalinčiakova 12",
+   "founder": "mestská",
+   "children": 76
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Odborárska 2",
+   "founder": "mestská",
+   "children": 76
+  },
+  {
+   "district": "Petržalka",
+   "address": "Bradáčova 4",
+   "founder": "mestská",
+   "children": 76
+  },
+  {
+   "district": "Rača",
+   "address": "Cyprichova 74",
+   "founder": "mestská",
+   "children": 76
+  },
+  {
+   "district": "Rača",
+   "address": "Pri Šajbách 22A",
+   "founder": "mestská",
+   "children": 76
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Grösslingová 48",
+   "founder": "mestská",
+   "children": 76
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Galbavého 5",
+   "founder": "mestská",
+   "children": 75
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Heydukova 25",
+   "founder": "mestská",
+   "children": 75
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Javorinská 9",
+   "founder": "mestská",
+   "children": 74
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Adámiho 11",
+   "founder": "mestská",
+   "children": 73
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Karadžičova 51",
+   "founder": "mestská",
+   "children": 73
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Ulica 29. augusta 6",
+   "founder": "mestská",
+   "children": 73
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Suchohradská 3",
+   "founder": "mestská",
+   "children": 72
+  },
+  {
+   "district": "Petržalka",
+   "address": "Tupolevova 20",
+   "founder": "mestská",
+   "children": 72
+  },
+  {
+   "district": "Čunovo",
+   "address": "Cédrová ulica 6",
+   "founder": "mestská",
+   "children": 72
+  },
+  {
+   "district": "Petržalka",
+   "address": "Holíčska 30",
+   "founder": "mestská",
+   "children": 71
+  },
+  {
+   "district": "Ružinov",
+   "address": "Ivanská cesta 32E",
+   "founder": "mestská",
+   "children": 71
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Dostojevského rad 1",
+   "founder": "súkromná",
+   "children": 70
+  },
+  {
+   "district": "Petržalka",
+   "address": "Gessayova 31",
+   "founder": "mestská",
+   "children": 69
+  },
+  {
+   "district": "Ružinov",
+   "address": "Pavlovičova 3",
+   "founder": "cirkevná",
+   "children": 69
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Cintorínska 7669/14",
+   "founder": "súkromná",
+   "children": 69
+  },
+  {
+   "district": "Petržalka",
+   "address": "Macharova 1",
+   "founder": "mestská",
+   "children": 68
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Bazovského 4",
+   "founder": "mestská",
+   "children": 67
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Na Revíne 14",
+   "founder": "mestská",
+   "children": 67
+  },
+  {
+   "district": "Petržalka",
+   "address": "Fialová 12",
+   "founder": "mestská",
+   "children": 66
+  },
+  {
+   "district": "Petržalka",
+   "address": "Vavilovova 18",
+   "founder": "súkromná",
+   "children": 66
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Hrebendova 44/C",
+   "founder": "súkromná",
+   "children": 66
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Majerníkova 60",
+   "founder": "mestská",
+   "children": 62
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Bilíkova 1",
+   "founder": "cirkevná",
+   "children": 61
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Nejedlého 8",
+   "founder": "mestská",
+   "children": 61
+  },
+  {
+   "district": "Petržalka",
+   "address": "M. C. Sklodowskej 1",
+   "founder": "súkromná",
+   "children": 61
+  },
+  {
+   "district": "Lamač",
+   "address": "Zlatohorská 18",
+   "founder": "cirkevná",
+   "children": 60
+  },
+  {
+   "district": "Rača",
+   "address": "Kadnárova 69",
+   "founder": "mestská",
+   "children": 60
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Vazovova 16",
+   "founder": "mestská",
+   "children": 60
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Námestie generála Viesta",
+   "founder": "mestská",
+   "children": 59
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Pribinova 19",
+   "founder": "súkromná",
+   "children": 56
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Tabaková 10",
+   "founder": "mestská",
+   "children": 56
+  },
+  {
+   "district": "Dúbravka",
+   "address": "J. Valašťana Dolinského 1",
+   "founder": "súkromná",
+   "children": 55
+  },
+  {
+   "district": "Ružinov",
+   "address": "Borodáčova 2",
+   "founder": "mestská",
+   "children": 55
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Kuzmányho 9",
+   "founder": "mestská",
+   "children": 55
+  },
+  {
+   "district": "Ružinov",
+   "address": "Sklenárova 1359/4",
+   "founder": "súkromná",
+   "children": 54
+  },
+  {
+   "district": "Lamač",
+   "address": "Borinská 23",
+   "founder": "súkromná",
+   "children": 53
+  },
+  {
+   "district": "Petržalka",
+   "address": "Májová 3303/23",
+   "founder": "súkromná",
+   "children": 51
+  },
+  {
+   "district": "Petržalka",
+   "address": "Záporožská 8",
+   "founder": "súkromná",
+   "children": 51
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Beskydská 7",
+   "founder": "mestská",
+   "children": 51
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Karadžičova 7243/10",
+   "founder": "súkromná",
+   "children": 51
+  },
+  {
+   "district": "Devín",
+   "address": "Kremeľská 36",
+   "founder": "mestská",
+   "children": 50
+  },
+  {
+   "district": "Jarovce",
+   "address": "Trnková 4",
+   "founder": "mestská",
+   "children": 49
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Česká 10",
+   "founder": "súkromná",
+   "children": 49
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Mokrohájska cesta 3",
+   "founder": "súkromná",
+   "children": 48
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Búdková 21",
+   "founder": "mestská",
+   "children": 45
+  },
+  {
+   "district": "Čunovo",
+   "address": "Hraničiarska 101",
+   "founder": "mestská",
+   "children": 45
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Dúbravská cesta 14",
+   "founder": "súkromná",
+   "children": 44
+  },
+  {
+   "district": "Ružinov",
+   "address": "Mlynské nivy 44/C",
+   "founder": "súkromná",
+   "children": 43
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Cádrova 15",
+   "founder": "mestská",
+   "children": 42
+  },
+  {
+   "district": "Petržalka",
+   "address": "Gustáva Mallého 2",
+   "founder": "súkromná",
+   "children": 42
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Kysucká 7691/4",
+   "founder": "súkromná",
+   "children": 42
+  },
+  {
+   "district": "Petržalka",
+   "address": "Strečnianska 15",
+   "founder": "cirkevná",
+   "children": 41
+  },
+  {
+   "district": "Petržalka",
+   "address": "Žehrianska 3236/6",
+   "founder": "súkromná",
+   "children": 41
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Staré grunty 330",
+   "founder": "súkromná",
+   "children": 40
+  },
+  {
+   "district": "Petržalka",
+   "address": "Einsteinova 19",
+   "founder": "súkromná",
+   "children": 40
+  },
+  {
+   "district": "Petržalka",
+   "address": "Polereckého 3",
+   "founder": "súkromná",
+   "children": 40
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Staromlynská 51",
+   "founder": "mestská",
+   "children": 40
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Lazaretská 9",
+   "founder": "súkromná",
+   "children": 39
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Brnianska 47",
+   "founder": "mestská",
+   "children": 38
+  },
+  {
+   "district": "Ružinov",
+   "address": "Svidnícka 104/4",
+   "founder": "súkromná",
+   "children": 37
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Donská 119",
+   "founder": "súkromná",
+   "children": 36
+  },
+  {
+   "district": "Ružinov",
+   "address": "Mlynské Nivy 12",
+   "founder": "súkromná",
+   "children": 36
+  },
+  {
+   "district": "Petržalka",
+   "address": "Gessayova 2",
+   "founder": "mestská",
+   "children": 35
+  },
+  {
+   "district": "Petržalka",
+   "address": "Holíčska 50",
+   "founder": "mestská",
+   "children": 35
+  },
+  {
+   "district": "Ružinov",
+   "address": "Sečovská 3",
+   "founder": "súkromná",
+   "children": 35
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Mikovíniho 3",
+   "founder": "súkromná",
+   "children": 34
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Rešetkova 6",
+   "founder": "mestská",
+   "children": 34
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Jozefská 4",
+   "founder": "súkromná",
+   "children": 32
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Špitálska 49",
+   "founder": "mestská",
+   "children": 32
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Bagarova 20",
+   "founder": "súkromná",
+   "children": 31
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Osadná 5",
+   "founder": "mestská",
+   "children": 31
+  },
+  {
+   "district": "Rusovce",
+   "address": "Gerulatská 4B",
+   "founder": "cirkevná",
+   "children": 31
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Ferienčíkova 12",
+   "founder": "mestská",
+   "children": 31
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Bazovského 2",
+   "founder": "súkromná",
+   "children": 30
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Líščie údolie 43/6357",
+   "founder": "súkromná",
+   "children": 30
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Gorazdova 11",
+   "founder": "súkromná",
+   "children": 30
+  },
+  {
+   "district": "Vajnory",
+   "address": "Osloboditeľská 27",
+   "founder": "cirkevná",
+   "children": 29
+  },
+  {
+   "district": "Ružinov",
+   "address": "Radničné námestie 4",
+   "founder": "súkromná",
+   "children": 28
+  },
+  {
+   "district": "Petržalka",
+   "address": "Gercenova 10",
+   "founder": "súkromná",
+   "children": 27
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Panenská 4",
+   "founder": "súkromná",
+   "children": 27
+  },
+  {
+   "district": "Čunovo",
+   "address": "Ražná 336/5",
+   "founder": "súkromná",
+   "children": 27
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Karloveská 64",
+   "founder": "súkromná",
+   "children": 26
+  },
+  {
+   "district": "Petržalka",
+   "address": "Dolnozemská cesta 3280/1A",
+   "founder": "súkromná",
+   "children": 26
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Malá 6",
+   "founder": "mestská",
+   "children": 26
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Podjavorinskej 1",
+   "founder": "mestská",
+   "children": 26
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Staré Grunty 324A",
+   "founder": "súkromná",
+   "children": 24
+  },
+  {
+   "district": "Petržalka",
+   "address": "Krupinská 2942/4",
+   "founder": "súkromná",
+   "children": 24
+  },
+  {
+   "district": "Rača",
+   "address": "Hrušková 2D",
+   "founder": "súkromná",
+   "children": 24
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Blumentálska 16",
+   "founder": "súkromná",
+   "children": 24
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Padlých hrdinov 8",
+   "founder": "súkromná",
+   "children": 22
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Bernolákova 2716/1",
+   "founder": "súkromná",
+   "children": 21
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Rubínová 2",
+   "founder": "súkromná",
+   "children": 20
+  },
+  {
+   "district": "Rača",
+   "address": "Rostovská 13",
+   "founder": "súkromná",
+   "children": 20
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Odeská 53",
+   "founder": "súkromná",
+   "children": 19
+  },
+  {
+   "district": "Ružinov",
+   "address": "Stálicová 2",
+   "founder": "súkromná",
+   "children": 19
+  },
+  {
+   "district": "Ružinov",
+   "address": "Súmračná 3264/27",
+   "founder": "súkromná",
+   "children": 19
+  },
+  {
+   "district": "Ružinov",
+   "address": "Gruzínska 12",
+   "founder": "súkromná",
+   "children": 18
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Bilíkova 34",
+   "founder": "súkromná",
+   "children": 17
+  },
+  {
+   "district": "Ružinov",
+   "address": "Šumavská 34",
+   "founder": "súkromná",
+   "children": 17
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Drotárska cesta 48",
+   "founder": "súkromná",
+   "children": 16
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Palisády 51",
+   "founder": "súkromná",
+   "children": 16
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Nad lúčkami 4",
+   "founder": "súkromná",
+   "children": 15
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Trnavská 47",
+   "founder": "súkromná",
+   "children": 15
+  },
+  {
+   "district": "Vrakuňa",
+   "address": "Železničná 34",
+   "founder": "súkromná",
+   "children": 14
+  },
+  {
+   "district": "Ružinov",
+   "address": "Jadrová 4",
+   "founder": "súkromná",
+   "children": 13
+  },
+  {
+   "district": "Ružinov",
+   "address": "Mierová 170",
+   "founder": "súkromná",
+   "children": 13
+  },
+  {
+   "district": "Ružinov",
+   "address": "Kostlivého 19",
+   "founder": "súkromná",
+   "children": 11
+  },
+  {
+   "district": "Lamač",
+   "address": "Heyrovského 2",
+   "founder": "súkromná",
+   "children": 9
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Trnavská cesta 3421/39",
+   "founder": "súkromná",
+   "children": 8
+  },
+  {
+   "district": "Petržalka",
+   "address": "Viedenská cesta 3-7",
+   "founder": "súkromná",
+   "children": 6
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Hummelova 4",
+   "founder": "súkromná",
+   "children": 6
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Drevená 4",
+   "founder": "súkromná",
+   "children": 5
+  }
+ ],
+ "primary": [
+  {
+   "district": "Ružinov",
+   "address": "Ostredková 14",
+   "founder": "mestská",
+   "children": 963
+  },
+  {
+   "district": "Záhorská Bystrica",
+   "address": "Hargašova 5",
+   "founder": "mestská",
+   "children": 962
+  },
+  {
+   "district": "Devínska Nová Ves",
+   "address": "Ivana Bukovčana 3",
+   "founder": "mestská",
+   "children": 951
+  },
+  {
+   "district": "Ružinov",
+   "address": "Drieňová 16",
+   "founder": "mestská",
+   "children": 887
+  },
+  {
+   "district": "Vrakuňa",
+   "address": "Železničná 14",
+   "founder": "mestská",
+   "children": 865
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Za kasárňou 2",
+   "founder": "mestská",
+   "children": 861
+  },
+  {
+   "district": "Petržalka",
+   "address": "Turnianska 10",
+   "founder": "mestská",
+   "children": 861
+  },
+  {
+   "district": "Rača",
+   "address": "Hubeného 25",
+   "founder": "mestská",
+   "children": 808
+  },
+  {
+   "district": "Petržalka",
+   "address": "Budatínska 61",
+   "founder": "mestská",
+   "children": 788
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Beňovského 1",
+   "founder": "mestská",
+   "children": 759
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Vazovova 4",
+   "founder": "mestská",
+   "children": 759
+  },
+  {
+   "district": "Vrakuňa",
+   "address": "Rajčianska 3",
+   "founder": "mestská",
+   "children": 759
+  },
+  {
+   "district": "Rača",
+   "address": "Tbiliská 4",
+   "founder": "mestská",
+   "children": 743
+  },
+  {
+   "district": "Ružinov",
+   "address": "Ružová dolina 29",
+   "founder": "mestská",
+   "children": 738
+  },
+  {
+   "district": "Petržalka",
+   "address": "Pankúchova 4",
+   "founder": "mestská",
+   "children": 735
+  },
+  {
+   "district": "Petržalka",
+   "address": "Tupolevova 20",
+   "founder": "mestská",
+   "children": 733
+  },
+  {
+   "district": "Lamač",
+   "address": "Malokarpatské nám. 1",
+   "founder": "mestská",
+   "children": 727
+  },
+  {
+   "district": "Petržalka",
+   "address": "Černyševského 8",
+   "founder": "mestská",
+   "children": 722
+  },
+  {
+   "district": "Petržalka",
+   "address": "Nobelovo námestie 6",
+   "founder": "mestská",
+   "children": 711
+  },
+  {
+   "district": "Ružinov",
+   "address": "Nevädzová 2",
+   "founder": "mestská",
+   "children": 709
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Tilgnerova 14",
+   "founder": "mestská",
+   "children": 707
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Pri kríži 11",
+   "founder": "mestská",
+   "children": 687
+  },
+  {
+   "district": "Petržalka",
+   "address": "Dudova 2",
+   "founder": "mestská",
+   "children": 685
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Majerníkova 62",
+   "founder": "mestská",
+   "children": 684
+  },
+  {
+   "district": "Petržalka",
+   "address": "Gercenova 10",
+   "founder": "cirkevná",
+   "children": 678
+  },
+  {
+   "district": "Ružinov",
+   "address": "Medzilaborecká 11",
+   "founder": "mestská",
+   "children": 670
+  },
+  {
+   "district": "Petržalka",
+   "address": "Beňadická 38",
+   "founder": "cirkevná",
+   "children": 646
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Karloveská 61",
+   "founder": "mestská",
+   "children": 634
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Sokolíkova 2",
+   "founder": "mestská",
+   "children": 632
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Podzáhradná 51",
+   "founder": "mestská",
+   "children": 631
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Karloveská 32",
+   "founder": "cirkevná",
+   "children": 628
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Sibírska 39",
+   "founder": "mestská",
+   "children": 622
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Mudroňova 83",
+   "founder": "mestská",
+   "children": 605
+  },
+  {
+   "district": "Vrakuňa",
+   "address": "Žitavská 1",
+   "founder": "mestská",
+   "children": 592
+  },
+  {
+   "district": "Petržalka",
+   "address": "Krásnohorská 3127/14",
+   "founder": "súkromná",
+   "children": 577
+  },
+  {
+   "district": "Petržalka",
+   "address": "Holíčska 50",
+   "founder": "mestská",
+   "children": 576
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Úprkova 3",
+   "founder": "súkromná",
+   "children": 574
+  },
+  {
+   "district": "Petržalka",
+   "address": "Lachova 1",
+   "founder": "mestská",
+   "children": 573
+  },
+  {
+   "district": "Ružinov",
+   "address": "Mierová 46",
+   "founder": "mestská",
+   "children": 564
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Nejedlého 8",
+   "founder": "mestská",
+   "children": 552
+  },
+  {
+   "district": "Ružinov",
+   "address": "Vrútocká 58",
+   "founder": "mestská",
+   "children": 547
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Grösslingová 48",
+   "founder": "mestská",
+   "children": 545
+  },
+  {
+   "district": "Devínska Nová Ves",
+   "address": "Pavla Horova 16",
+   "founder": "mestská",
+   "children": 529
+  },
+  {
+   "district": "Ružinov",
+   "address": "Bachova 4",
+   "founder": "cirkevná",
+   "children": 528
+  },
+  {
+   "district": "Dúbravka",
+   "address": "J. Valašťana Dolinského 1",
+   "founder": "súkromná",
+   "children": 519
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Česká 10",
+   "founder": "súkromná",
+   "children": 513
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Palackého 1",
+   "founder": "cirkevná",
+   "children": 507
+  },
+  {
+   "district": "Rača",
+   "address": "Plickova 9",
+   "founder": "mestská",
+   "children": 501
+  },
+  {
+   "district": "Ružinov",
+   "address": "Borodáčova 2",
+   "founder": "mestská",
+   "children": 491
+  },
+  {
+   "district": "Ružinov",
+   "address": "Kulíškova 8",
+   "founder": "mestská",
+   "children": 491
+  },
+  {
+   "district": "Vajnory",
+   "address": "Osloboditeľská 1",
+   "founder": "mestská",
+   "children": 486
+  },
+  {
+   "district": "Petržalka",
+   "address": "Gessayova 2",
+   "founder": "mestská",
+   "children": 480
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Kalinčiakova 12",
+   "founder": "mestská",
+   "children": 460
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Dubová 1",
+   "founder": "mestská",
+   "children": 460
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Cádrova 23",
+   "founder": "mestská",
+   "children": 444
+  },
+  {
+   "district": "Rusovce",
+   "address": "Vývojová 228",
+   "founder": "mestská",
+   "children": 435
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Bieloruská 1",
+   "founder": "mestská",
+   "children": 432
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Škarniclova 1",
+   "founder": "mestská",
+   "children": 421
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Hlboká cesta 4",
+   "founder": "mestská",
+   "children": 405
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Jelenia 16",
+   "founder": "mestská",
+   "children": 400
+  },
+  {
+   "district": "Petržalka",
+   "address": "Prokofievova 5",
+   "founder": "mestská",
+   "children": 385
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Dudvážska 6",
+   "founder": "súkromná",
+   "children": 380
+  },
+  {
+   "district": "Jarovce",
+   "address": "Trnková 1",
+   "founder": "mestská",
+   "children": 372
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Odborárska 2",
+   "founder": "mestská",
+   "children": 362
+  },
+  {
+   "district": "Rača",
+   "address": "Detvianska 24",
+   "founder": "cirkevná",
+   "children": 348
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Nedbalova 4",
+   "founder": "cirkevná",
+   "children": 345
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Jeséniova 54",
+   "founder": "mestská",
+   "children": 334
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Riazanská 75",
+   "founder": "mestská",
+   "children": 334
+  },
+  {
+   "district": "Petržalka",
+   "address": "Pankúchova 6",
+   "founder": "mestská",
+   "children": 330
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Česká 10",
+   "founder": "mestská",
+   "children": 293
+  },
+  {
+   "district": "Petržalka",
+   "address": "M. C. Sklodowskej 1",
+   "founder": "súkromná",
+   "children": 260
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Zochova 6-8",
+   "founder": "súkromná",
+   "children": 260
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Dunajská 13",
+   "founder": "mestská",
+   "children": 257
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Palisády 51",
+   "founder": "súkromná",
+   "children": 228
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Biskupická 21",
+   "founder": "mestská",
+   "children": 227
+  },
+  {
+   "district": "Ružinov",
+   "address": "Košická",
+   "founder": "mestská",
+   "children": 220
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Vihorlatská 10",
+   "founder": "súkromná",
+   "children": 219
+  },
+  {
+   "district": "Vajnory",
+   "address": "Osloboditeľská 27",
+   "founder": "cirkevná",
+   "children": 203
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Mokrohájska 3392/3",
+   "founder": "súkromná",
+   "children": 173
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Bárdošova 2724/33",
+   "founder": "súkromná",
+   "children": 165
+  },
+  {
+   "district": "Ružinov",
+   "address": "Radničné námestie 4",
+   "founder": "súkromná",
+   "children": 163
+  },
+  {
+   "district": "Lamač",
+   "address": "Borinská 23",
+   "founder": "súkromná",
+   "children": 158
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Majerníkova 62",
+   "founder": "súkromná",
+   "children": 144
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Palisády 57",
+   "founder": "cirkevná",
+   "children": 141
+  },
+  {
+   "district": "Ružinov",
+   "address": "Ostredková 10",
+   "founder": "mestská",
+   "children": 140
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Bilíkova 34",
+   "founder": "súkromná",
+   "children": 133
+  },
+  {
+   "district": "Petržalka",
+   "address": "Vavilovova 18",
+   "founder": "súkromná",
+   "children": 129
+  },
+  {
+   "district": "Podunajské Biskupice",
+   "address": "Vetvárska 7",
+   "founder": "mestská",
+   "children": 126
+  },
+  {
+   "district": "Nové Mesto",
+   "address": "Trnavská cesta 3421/39",
+   "founder": "súkromná",
+   "children": 122
+  },
+  {
+   "district": "Ružinov",
+   "address": "Novohradská 3",
+   "founder": "mestská",
+   "children": 111
+  },
+  {
+   "district": "Karlova Ves",
+   "address": "Karloveská 64",
+   "founder": "súkromná",
+   "children": 103
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Panenská 4",
+   "founder": "súkromná",
+   "children": 101
+  },
+  {
+   "district": "Petržalka",
+   "address": "Znievska 3025/9-11",
+   "founder": "súkromná",
+   "children": 98
+  },
+  {
+   "district": "Petržalka",
+   "address": "Zadunajská 406/4",
+   "founder": "súkromná",
+   "children": 95
+  },
+  {
+   "district": "Petržalka",
+   "address": "Viedenská cesta 3-7",
+   "founder": "súkromná",
+   "children": 84
+  },
+  {
+   "district": "Ružinov",
+   "address": "Svidnícka 104/4",
+   "founder": "súkromná",
+   "children": 78
+  },
+  {
+   "district": "Petržalka",
+   "address": "Hrobákova 11",
+   "founder": "súkromná",
+   "children": 65
+  },
+  {
+   "district": "Ružinov",
+   "address": "Vlčie hrdlo 50",
+   "founder": "súkromná",
+   "children": 60
+  },
+  {
+   "district": "Vrakuňa",
+   "address": "Vážska 34",
+   "founder": "súkromná",
+   "children": 58
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Riznerova 5",
+   "founder": "súkromná",
+   "children": 49
+  },
+  {
+   "district": "Petržalka",
+   "address": "Záporožská 8",
+   "founder": "súkromná",
+   "children": 43
+  },
+  {
+   "district": "Dúbravka",
+   "address": "Bagarova 20",
+   "founder": "súkromná",
+   "children": 38
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Hummelova 4",
+   "founder": "súkromná",
+   "children": 36
+  },
+  {
+   "district": "Staré Mesto",
+   "address": "Kráľovské údolie 4570/8",
+   "founder": "súkromná",
+   "children": 33
+  },
+  {
+   "district": "Ružinov",
+   "address": "Mierová 170",
+   "founder": "súkromná",
+   "children": 25
+  }
+ ],
+ "by_district": {
+  "Staré Mesto": {
+   "kindergartens": 36,
+   "kg_children": 1971,
+   "kg_capacity": 2185,
+   "kg_refused": 316,
+   "primary": 18,
+   "primary_children": 6126
+  },
+  "Podunajské Biskupice": {
+   "kindergartens": 6,
+   "kg_children": 874,
+   "kg_capacity": 1001,
+   "kg_refused": 107,
+   "primary": 5,
+   "primary_children": 1796
+  },
+  "Ružinov": {
+   "kindergartens": 29,
+   "kg_children": 3047,
+   "kg_capacity": 3334,
+   "kg_refused": 894,
+   "primary": 17,
+   "primary_children": 7385
+  },
+  "Vrakuňa": {
+   "kindergartens": 4,
+   "kg_children": 560,
+   "kg_capacity": 568,
+   "kg_refused": 73,
+   "primary": 4,
+   "primary_children": 2274
+  },
+  "Nové Mesto": {
+   "kindergartens": 21,
+   "kg_children": 1345,
+   "kg_capacity": 1672,
+   "kg_refused": 926,
+   "primary": 12,
+   "primary_children": 4729
+  },
+  "Rača": {
+   "kindergartens": 11,
+   "kg_children": 838,
+   "kg_capacity": 1063,
+   "kg_refused": 204,
+   "primary": 4,
+   "primary_children": 2400
+  },
+  "Vajnory": {
+   "kindergartens": 2,
+   "kg_children": 224,
+   "kg_capacity": 239,
+   "kg_refused": 5,
+   "primary": 2,
+   "primary_children": 689
+  },
+  "Devínska Nová Ves": {
+   "kindergartens": 2,
+   "kg_children": 603,
+   "kg_capacity": 695,
+   "kg_refused": 5,
+   "primary": 2,
+   "primary_children": 1480
+  },
+  "Dúbravka": {
+   "kindergartens": 17,
+   "kg_children": 1167,
+   "kg_capacity": 1414,
+   "kg_refused": 67,
+   "primary": 7,
+   "primary_children": 3320
+  },
+  "Karlova Ves": {
+   "kindergartens": 17,
+   "kg_children": 1128,
+   "kg_capacity": 1358,
+   "kg_refused": 143,
+   "primary": 7,
+   "primary_children": 3073
+  },
+  "Devín": {
+   "kindergartens": 1,
+   "kg_children": 50,
+   "kg_capacity": 57,
+   "kg_refused": 0,
+   "primary": 0,
+   "primary_children": 0
+  },
+  "Lamač": {
+   "kindergartens": 4,
+   "kg_children": 325,
+   "kg_capacity": 415,
+   "kg_refused": 38,
+   "primary": 2,
+   "primary_children": 885
+  },
+  "Záhorská Bystrica": {
+   "kindergartens": 2,
+   "kg_children": 285,
+   "kg_capacity": 351,
+   "kg_refused": 117,
+   "primary": 1,
+   "primary_children": 962
+  },
+  "Čunovo": {
+   "kindergartens": 3,
+   "kg_children": 144,
+   "kg_capacity": 153,
+   "kg_refused": 36,
+   "primary": 0,
+   "primary_children": 0
+  },
+  "Jarovce": {
+   "kindergartens": 2,
+   "kg_children": 153,
+   "kg_capacity": 268,
+   "kg_refused": 8,
+   "primary": 1,
+   "primary_children": 372
+  },
+  "Petržalka": {
+   "kindergartens": 42,
+   "kg_children": 3573,
+   "kg_capacity": 4526,
+   "kg_refused": 703,
+   "primary": 22,
+   "primary_children": 10254
+  },
+  "Rusovce": {
+   "kindergartens": 2,
+   "kg_children": 140,
+   "kg_capacity": 160,
+   "kg_refused": 13,
+   "primary": 1,
+   "primary_children": 435
+  }
+ }
+}
